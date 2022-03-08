@@ -1,4 +1,4 @@
 Bienvenue au Wiki ActuariatVieCNAM !
 
 
-* [SoumissionTitanic]
+* [[SoumissionTitanic]]
